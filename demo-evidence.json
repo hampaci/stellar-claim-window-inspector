@@ -1,0 +1,571 @@
+{
+  "createdAt": "2026-12-17T00:13:38.430Z",
+  "network": "testnet",
+  "realFundsSpentUSD": 0,
+  "testnetFeeStroops": "1200",
+  "transactions": [
+    {
+      "label": "Fund our recipient",
+      "hash": "2b18f61762f492495b9e74b71df2a7adadb123f9c6cad151f0796821cc6ae846",
+      "successful": true,
+      "feeStroops": "100",
+      "ledger": 6288538,
+      "closeTime": "2026-12-17T00:12:24Z",
+      "resultCodes": null,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/2b18f61762f492495b9e74b71df2a7adadb123f9c6cad151f0796821cc6ae846"
+    },
+    {
+      "label": "Exclusive recipient before refund",
+      "hash": "5a8ec86cf667db25af44f7cd4f1012046541201a5a55d31262fd8b4e12c3ebeb",
+      "successful": true,
+      "feeStroops": "100",
+      "ledger": 6288539,
+      "closeTime": "2026-12-17T00:12:29Z",
+      "resultCodes": null,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/5a8ec86cf667db25af44f7cd4f1012046541201a5a55d31262fd8b4e12c3ebeb"
+    },
+    {
+      "label": "Sender cannot claim before refund boundary",
+      "hash": "9d002934eb477b0536a1c984c20ecb60c58c0a76012c15d172df3bf212955f98",
+      "successful": false,
+      "feeStroops": "100",
+      "ledger": 6288540,
+      "closeTime": "2026-12-17T00:12:34Z",
+      "resultCodes": {
+        "transaction": "tx_failed",
+        "operations": [
+          "op_cannot_claim"
+        ]
+      },
+      "explorer": "https://stellar.expert/explorer/testnet/tx/9d002934eb477b0536a1c984c20ecb60c58c0a76012c15d172df3bf212955f98"
+    },
+    {
+      "label": "Recipient claims exclusive payment",
+      "hash": "00007da956a45630fadf50916f46b8dbd49ab415369a54456d284b8fc497f39b",
+      "successful": true,
+      "feeStroops": "100",
+      "ledger": 6288541,
+      "closeTime": "2026-12-17T00:12:39Z",
+      "resultCodes": null,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/00007da956a45630fadf50916f46b8dbd49ab415369a54456d284b8fc497f39b"
+    },
+    {
+      "label": "Overlapping rights",
+      "hash": "4571cca1b9807ad73729cbcf7673113699beec398d05e9652e93f587bdbf78a6",
+      "successful": true,
+      "feeStroops": "100",
+      "ledger": 6288542,
+      "closeTime": "2026-12-17T00:12:44Z",
+      "resultCodes": null,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/4571cca1b9807ad73729cbcf7673113699beec398d05e9652e93f587bdbf78a6"
+    },
+    {
+      "label": "Recipient wins overlap",
+      "hash": "564c4348ce6174171c87c9d46fd495c06d8851a18c2b713359323be5540f8725",
+      "successful": true,
+      "feeStroops": "100",
+      "ledger": 6288543,
+      "closeTime": "2026-12-17T00:12:49Z",
+      "resultCodes": null,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/564c4348ce6174171c87c9d46fd495c06d8851a18c2b713359323be5540f8725"
+    },
+    {
+      "label": "Second claimant cannot consume same balance",
+      "hash": "2a5f832b59bbedf1030cd0cc8e672ea0f98dc17c42a24842258079d88a023147",
+      "successful": false,
+      "feeStroops": "100",
+      "ledger": 6288544,
+      "closeTime": "2026-12-17T00:12:54Z",
+      "resultCodes": {
+        "transaction": "tx_failed",
+        "operations": [
+          "op_does_not_exist"
+        ]
+      },
+      "explorer": "https://stellar.expert/explorer/testnet/tx/2a5f832b59bbedf1030cd0cc8e672ea0f98dc17c42a24842258079d88a023147"
+    },
+    {
+      "label": "No future time path",
+      "hash": "3f5bc66cdb2b371b066d8514f690068867f806e63e82db9b935be19417120b0a",
+      "successful": true,
+      "feeStroops": "100",
+      "ledger": 6288545,
+      "closeTime": "2026-12-17T00:12:59Z",
+      "resultCodes": null,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/3f5bc66cdb2b371b066d8514f690068867f806e63e82db9b935be19417120b0a"
+    },
+    {
+      "label": "Closed predicate cannot claim",
+      "hash": "955b5df969a84f111ca7180f410b281028af350f8cbce2eba6acfb4620ecb7f1",
+      "successful": false,
+      "feeStroops": "100",
+      "ledger": 6288546,
+      "closeTime": "2026-12-17T00:13:04Z",
+      "resultCodes": {
+        "transaction": "tx_failed",
+        "operations": [
+          "op_cannot_claim"
+        ]
+      },
+      "explorer": "https://stellar.expert/explorer/testnet/tx/955b5df969a84f111ca7180f410b281028af350f8cbce2eba6acfb4620ecb7f1"
+    },
+    {
+      "label": "Relative exclusive refund boundary",
+      "hash": "23865cd2c2cb105b98f5364cfd3c448c63b038eb564f54e5182aaacdc3d8aa99",
+      "successful": true,
+      "feeStroops": "100",
+      "ledger": 6288547,
+      "closeTime": "2026-12-17T00:13:09Z",
+      "resultCodes": null,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/23865cd2c2cb105b98f5364cfd3c448c63b038eb564f54e5182aaacdc3d8aa99"
+    },
+    {
+      "label": "Relative refund rejected before boundary",
+      "hash": "9452b8d3315ff5156121c90c16e84bc083da8c828c5786f3d05aec8ac8b5b740",
+      "successful": false,
+      "feeStroops": "100",
+      "ledger": 6288548,
+      "closeTime": "2026-12-17T00:13:14Z",
+      "resultCodes": {
+        "transaction": "tx_failed",
+        "operations": [
+          "op_cannot_claim"
+        ]
+      },
+      "explorer": "https://stellar.expert/explorer/testnet/tx/9452b8d3315ff5156121c90c16e84bc083da8c828c5786f3d05aec8ac8b5b740"
+    },
+    {
+      "label": "Sender claims after relative refund boundary",
+      "hash": "24ba9af70979fd949b7632634cd33e9ad86df7ef37eae049d66b8828fb659e54",
+      "successful": true,
+      "feeStroops": "100",
+      "ledger": 6288553,
+      "closeTime": "2026-12-17T00:13:39Z",
+      "resultCodes": null,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/24ba9af70979fd949b7632634cd33e9ad86df7ef37eae049d66b8828fb659e54"
+    }
+  ],
+  "cases": [
+    {
+      "label": "Exclusive recipient before refund",
+      "balanceId": "00000000ca195af3945be35460b22fd054453f4183828b9040e58f226b1d4e0cf5070660",
+      "creationCloseTime": "1797466349",
+      "claimants": [
+        {
+          "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+          "predicate": {
+            "abs_before": "2026-12-17T01:12:24Z",
+            "abs_before_epoch": "1797469944"
+          }
+        },
+        {
+          "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+          "predicate": {
+            "not": {
+              "abs_before": "2026-12-17T01:12:24Z",
+              "abs_before_epoch": "1797469944"
+            }
+          }
+        }
+      ],
+      "analysis": {
+        "scope": "Time eligibility only; assumes the balance has not already been claimed. Account, asset, authorization and trustline checks are separate.",
+        "fromTime": "1797466349",
+        "claimants": [
+          {
+            "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+            "predicate": {
+              "abs_before": "1797469944"
+            }
+          },
+          {
+            "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+            "predicate": {
+              "not": {
+                "abs_before": "1797469944"
+              }
+            }
+          }
+        ],
+        "intervals": [
+          {
+            "from": "1797466349",
+            "until": "1797469944",
+            "eligible": [
+              "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX"
+            ],
+            "kind": "exclusive",
+            "intentMismatch": false,
+            "expected": null,
+            "witness": "1797466349",
+            "explanations": [
+              {
+                "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+                "eligible": true,
+                "branches": [
+                  "predicate: 1797466349 < 1797469944 = true"
+                ]
+              },
+              {
+                "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+                "eligible": false,
+                "branches": [
+                  "predicate.not = false",
+                  "predicate.not[0]: 1797466349 < 1797469944 = true"
+                ]
+              }
+            ]
+          },
+          {
+            "from": "1797469944",
+            "until": null,
+            "eligible": [
+              "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC"
+            ],
+            "kind": "exclusive",
+            "intentMismatch": false,
+            "expected": null,
+            "witness": "1797469944",
+            "explanations": [
+              {
+                "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+                "eligible": false,
+                "branches": [
+                  "predicate: 1797469944 < 1797469944 = false"
+                ]
+              },
+              {
+                "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+                "eligible": true,
+                "branches": [
+                  "predicate.not = true",
+                  "predicate.not[0]: 1797469944 < 1797469944 = false"
+                ]
+              }
+            ]
+          }
+        ],
+        "neverEligible": [],
+        "permanentNoTimePath": false,
+        "findings": []
+      }
+    },
+    {
+      "label": "Overlapping rights",
+      "balanceId": "000000001da7b560aa1965dc9d14314218bf63e144e905aa128a42d55fd9e54ae6a608bb",
+      "creationCloseTime": "1797466364",
+      "claimants": [
+        {
+          "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+          "predicate": {
+            "not": {
+              "abs_before": "2026-12-17T00:11:38Z",
+              "abs_before_epoch": "1797466298"
+            }
+          }
+        },
+        {
+          "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+          "predicate": {
+            "not": {
+              "abs_before": "2026-12-17T00:11:38Z",
+              "abs_before_epoch": "1797466298"
+            }
+          }
+        }
+      ],
+      "analysis": {
+        "scope": "Time eligibility only; assumes the balance has not already been claimed. Account, asset, authorization and trustline checks are separate.",
+        "fromTime": "1797466364",
+        "claimants": [
+          {
+            "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+            "predicate": {
+              "not": {
+                "abs_before": "1797466298"
+              }
+            }
+          },
+          {
+            "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+            "predicate": {
+              "not": {
+                "abs_before": "1797466298"
+              }
+            }
+          }
+        ],
+        "intervals": [
+          {
+            "from": "1797466364",
+            "until": null,
+            "eligible": [
+              "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+              "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC"
+            ],
+            "kind": "overlap",
+            "intentMismatch": false,
+            "expected": null,
+            "witness": "1797466364",
+            "explanations": [
+              {
+                "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+                "eligible": true,
+                "branches": [
+                  "predicate.not = true",
+                  "predicate.not[0]: 1797466364 < 1797466298 = false"
+                ]
+              },
+              {
+                "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+                "eligible": true,
+                "branches": [
+                  "predicate.not = true",
+                  "predicate.not[0]: 1797466364 < 1797466298 = false"
+                ]
+              }
+            ]
+          }
+        ],
+        "neverEligible": [],
+        "permanentNoTimePath": false,
+        "findings": [
+          {
+            "from": "1797466364",
+            "until": null,
+            "eligible": [
+              "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+              "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC"
+            ],
+            "kind": "overlap",
+            "intentMismatch": false,
+            "expected": null,
+            "witness": "1797466364",
+            "explanations": [
+              {
+                "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+                "eligible": true,
+                "branches": [
+                  "predicate.not = true",
+                  "predicate.not[0]: 1797466364 < 1797466298 = false"
+                ]
+              },
+              {
+                "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+                "eligible": true,
+                "branches": [
+                  "predicate.not = true",
+                  "predicate.not[0]: 1797466364 < 1797466298 = false"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "No future time path",
+      "balanceId": "000000000cff19f78aefbc040f00ebbc001476bc1b629398cfb20386c79bcfde5f7bc69b",
+      "creationCloseTime": "1797466379",
+      "claimants": [
+        {
+          "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+          "predicate": {
+            "abs_before": "2026-12-17T00:11:38Z",
+            "abs_before_epoch": "1797466298"
+          }
+        },
+        {
+          "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+          "predicate": {
+            "abs_before": "2026-12-17T00:11:38Z",
+            "abs_before_epoch": "1797466298"
+          }
+        }
+      ],
+      "analysis": {
+        "scope": "Time eligibility only; assumes the balance has not already been claimed. Account, asset, authorization and trustline checks are separate.",
+        "fromTime": "1797466379",
+        "claimants": [
+          {
+            "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+            "predicate": {
+              "abs_before": "1797466298"
+            }
+          },
+          {
+            "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+            "predicate": {
+              "abs_before": "1797466298"
+            }
+          }
+        ],
+        "intervals": [
+          {
+            "from": "1797466379",
+            "until": null,
+            "eligible": [],
+            "kind": "gap",
+            "intentMismatch": false,
+            "expected": null,
+            "witness": "1797466379",
+            "explanations": [
+              {
+                "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+                "eligible": false,
+                "branches": [
+                  "predicate: 1797466379 < 1797466298 = false"
+                ]
+              },
+              {
+                "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+                "eligible": false,
+                "branches": [
+                  "predicate: 1797466379 < 1797466298 = false"
+                ]
+              }
+            ]
+          }
+        ],
+        "neverEligible": [
+          "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+          "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC"
+        ],
+        "permanentNoTimePath": true,
+        "findings": [
+          {
+            "from": "1797466379",
+            "until": null,
+            "eligible": [],
+            "kind": "gap",
+            "intentMismatch": false,
+            "expected": null,
+            "witness": "1797466379",
+            "explanations": [
+              {
+                "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+                "eligible": false,
+                "branches": [
+                  "predicate: 1797466379 < 1797466298 = false"
+                ]
+              },
+              {
+                "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+                "eligible": false,
+                "branches": [
+                  "predicate: 1797466379 < 1797466298 = false"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "Relative exclusive refund boundary",
+      "balanceId": "0000000053d06139c485f86b2f38fcfa106ef9925d7a8736d443c5d929601007cae080c8",
+      "creationCloseTime": "1797466389",
+      "claimants": [
+        {
+          "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+          "predicate": {
+            "abs_before": "2026-12-17T00:13:34Z",
+            "abs_before_epoch": "1797466414"
+          }
+        },
+        {
+          "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+          "predicate": {
+            "not": {
+              "abs_before": "2026-12-17T00:13:34Z",
+              "abs_before_epoch": "1797466414"
+            }
+          }
+        }
+      ],
+      "analysis": {
+        "scope": "Time eligibility only; assumes the balance has not already been claimed. Account, asset, authorization and trustline checks are separate.",
+        "fromTime": "1797466389",
+        "claimants": [
+          {
+            "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+            "predicate": {
+              "abs_before": "1797466414"
+            }
+          },
+          {
+            "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+            "predicate": {
+              "not": {
+                "abs_before": "1797466414"
+              }
+            }
+          }
+        ],
+        "intervals": [
+          {
+            "from": "1797466389",
+            "until": "1797466414",
+            "eligible": [
+              "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX"
+            ],
+            "kind": "exclusive",
+            "intentMismatch": false,
+            "expected": null,
+            "witness": "1797466389",
+            "explanations": [
+              {
+                "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+                "eligible": true,
+                "branches": [
+                  "predicate: 1797466389 < 1797466414 = true"
+                ]
+              },
+              {
+                "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+                "eligible": false,
+                "branches": [
+                  "predicate.not = false",
+                  "predicate.not[0]: 1797466389 < 1797466414 = true"
+                ]
+              }
+            ]
+          },
+          {
+            "from": "1797466414",
+            "until": null,
+            "eligible": [
+              "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC"
+            ],
+            "kind": "exclusive",
+            "intentMismatch": false,
+            "expected": null,
+            "witness": "1797466414",
+            "explanations": [
+              {
+                "destination": "GAEBDENGEFQRH563ZCJOCXROCTSR7BIJFWEGXAIVNYWIQEM4OY7H6BCX",
+                "eligible": false,
+                "branches": [
+                  "predicate: 1797466414 < 1797466414 = false"
+                ]
+              },
+              {
+                "destination": "GCFBLU3HOLVWBAKLT6NAP3HN4ZH67TUTRNJ6B7DTXZ4GMZOUXUSTEBGC",
+                "eligible": true,
+                "branches": [
+                  "predicate.not = true",
+                  "predicate.not[0]: 1797466414 < 1797466414 = false"
+                ]
+              }
+            ]
+          }
+        ],
+        "neverEligible": [],
+        "permanentNoTimePath": false,
+        "findings": []
+      }
+    }
+  ],
+  "keys": "Ephemeral in-memory Testnet keys; not persisted. Friendbot funds only.",
+  "scope": "All fixtures are ours. Failed claim attempts and their charged fees are included. No mainnet calls."
+}

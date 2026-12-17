@@ -1,0 +1,3 @@
+import http from 'node:http';import {readFile}from'node:fs/promises';
+const files={'/':'index.html','/core.js':'core.js','/app.js':'app.js','/demo-evidence.json':'demo-evidence.json','/demo.html':'demo.html','/app-desktop.png':'app-desktop.png'};
+http.createServer(async(req,res)=>{try{const path=files[new URL(req.url,'http://localhost').pathname];if(!path){res.writeHead(404).end();return;}const body=await readFile(new URL(path,import.meta.url));res.setHeader('Content-Type',path.endsWith('.js')?'text/javascript':path.endsWith('.json')?'application/json':'text/html');res.setHeader('Cache-Control','no-store');res.end(body);}catch{res.writeHead(404).end();}}).listen(4183,'127.0.0.1',()=>console.log('Claim Window Inspector: http://127.0.0.1:4183'));
