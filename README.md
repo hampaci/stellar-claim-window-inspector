@@ -4,7 +4,7 @@ A Stellar claimable-balance preflight tool: compare the combined time rights of 
 
 ## Publication status
 
-The GitHub repository has been created at [github.com/hampaci/stellar-claim-window-inspector](https://github.com/hampaci/stellar-claim-window-inspector); upload of this project and the deployed site have not been verified. The guided walkthrough is in [`demo.html`](demo.html). After GitHub Pages is deployed, its planned URL is [hampaci.github.io/stellar-claim-window-inspector/demo.html](https://hampaci.github.io/stellar-claim-window-inspector/demo.html). The walkthrough links to selected examples with `?example=overlap`, `?example=gap`, and `?example=exclusive`.
+The source is published at [github.com/hampaci/stellar-claim-window-inspector](https://github.com/hampaci/stellar-claim-window-inspector) and the live app is available at [hampaci.github.io/stellar-claim-window-inspector/](https://hampaci.github.io/stellar-claim-window-inspector/). The [guided walkthrough](https://hampaci.github.io/stellar-claim-window-inspector/demo.html) links to selected examples with `?example=overlap`, `?example=gap`, and `?example=exclusive`. Public URLs returned HTTP 200 on December 17, 2026, and the live race example showed three intervals with one intent mismatch. Submitted to Stellar Hacks: Full Orbit as [DoraHacks build 55046](https://dorahacks.io/build/55046); the event's Manage Submission panel confirmed Claim Window Inspector under Default Track with no pending changes. Entry is not a judging result or prize award. See [the publication receipt](PUBLICATION.md).
 
 ## Run locally
 
@@ -33,7 +33,7 @@ The Testnet runner records transaction hashes, actual ledger close times, measur
 - Predicate eligibility assumes the balance still exists. A first successful claim consumes the entire balance; there is no automatic refund.
 - Account existence, trustlines, issuer authorization, asset capacity and issuer clawback are outside temporal analysis. A terminal gap does not prove that issuer recovery is impossible.
 - Future ledger times cannot be promised from wall-clock time. Draft relative-time results depend on the proposed creation timestamp. Live imports start at the displayed current-time horizon, not the entire history of the balance.
-- This is an engineering prototype, not an audited production safety guarantee. No independent customer demand or global originality has been established. Repository creation does not establish that the project upload or Pages deployment is complete, and no hackathon submission status is claimed here.
+- This is an engineering prototype, not an audited production safety guarantee. No independent customer demand or global originality has been established. Public availability does not establish a DoraHacks submission or award.
 
 ## Economics
 

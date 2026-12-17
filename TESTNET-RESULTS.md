@@ -15,6 +15,6 @@ Inspect the [failed early relative refund](https://stellar.expert/explorer/testn
 
 Also passed: 12 core/XDR tests, including 200 generated Boolean predicate cases compared with independent finite-set calculations; headless local app tests including live Horizon lookup of our closed-path balance, invalid-input and edited-input invalidation, safe text rendering, exported JSON, and 390px mobile layout. The live test caught an account-ID wrapping issue; fixed it and reran successfully. Protocol tests caught the real Horizon ISO/epoch response shape; added a regression case.
 
-These tests validate the covered cases, not all transaction preconditions, network races or production safety. No customer demand or win probability is established. The app remains local and has not been submitted as a new entry.
+These tests validate the covered cases, not all transaction preconditions, network races or production safety. No customer demand or win probability is established. Tests were first completed locally; see [PUBLICATION.md](PUBLICATION.md) for later verified public availability. Hackathon status is separate.
 
 Budget $0 upfront; real cash spent and measured net earnings $0. Estimated net earnings per 30 days uncertain; $0 planning allowance. No real funds exposed within faucet-only Testnet scope. Main downside: unpaid effort and non-selection. No reward address needed.
