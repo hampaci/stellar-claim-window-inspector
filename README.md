@@ -1,5 +1,7 @@
 # Claim Window Inspector
 
+[Judge guide: official rubric, target-user workflow and evidence](EVALUATION.md) · [Reproducible checks](https://github.com/hampaci/stellar-claim-window-inspector/actions/workflows/checks.yml)
+
 A Stellar claimable-balance preflight tool: compare the combined time rights of every claimant with the intended recipient/refund agreement before funding. It partitions the selected time horizon exactly, identifies races and blackouts, and supplies counterexample timestamps and predicate branch traces. A simple status endpoint or date slider is not the contribution. See [the bounded novelty review](NOVELTY-REVIEW.md).
 
 ## Publication status
